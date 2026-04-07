@@ -1,5 +1,5 @@
-# 💫 About Me:
-# Hi there, I'm Hitesh! 👋<br><br>🎓 I'm a student passionate about web development<br>🛒 Built a full-stack online grocery e-commerce website using JavaScript, React & Node.js<br>⚡ I love turning ideas into real working projects<br>🌱 Currently improving my skills in React, Node.js & Python<br>🤝 Open to collaborations, internships & learning opportunities<br><br>## 🛠️ Tech Stack<br>- Frontend: React.js, JavaScript, HTML, CSS<br>- Backend: Node.js, Python<br>- Database: MySQL, MongoDB<br>- Currently exploring: REST APIs & deployment<br><br>## 📌 Featured Project<br>🛒 Online E-Commerce Website — A full-stack web app for browsing and ordering groceries online
+ About Me:
+# Hi there, I'm Hitesh! <br><br>🎓 I'm a student passionate about web development<br>🛒 Built a full-stack online E-commerce website using JavaScript, React & Node.js<br>⚡ I love turning ideas into real working projects<br> Currently improving my skills in React, Node.js & Python<br> Open to collaborations, internships & learning opportunities<br><br>## 🛠️ Tech Stack<br>- Frontend: React.js, JavaScript, HTML, CSS<br>- Backend: Node.js, Python<br>- Database: MySQL, MongoDB<br>- Currently exploring: REST APIs & deployment<br><br>##  Featured Project<br>🛒 Online E-Commerce Website — A full-stack web app for browsing and ordering groceries online
 
 
 ## 🌐 Socials:
