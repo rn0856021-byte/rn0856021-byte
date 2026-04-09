@@ -55,5 +55,5 @@ to robust backends and databases.
 ---
 
 ## 📫 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/jin-woo-sung-4478523a8/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+- **LinkedIn:** [www.linkedin.com/in/jin-woo-sung-4478523a8/](https://www.linkedin.com/in/jin-woo-sung-4478523a8/)
+- **Gmail:** [YOUR_EMAIL](hhiteshkumarnavghanbhai@gmail.com)
