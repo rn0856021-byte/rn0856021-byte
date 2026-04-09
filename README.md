@@ -6,11 +6,11 @@ building real-world web applications. I enjoy crafting clean,
 efficient, and scalable solutions — from responsive frontends
 to robust backends and databases.
 
-- 🎯 Focused on building impactful and user-friendly products
-- 🛒 Developed a full-stack Online Grocery E-Commerce Platform
-- 🌱 Continuously learning and improving my craft
-- 🤝 Open to collaborations, internships & freelance opportunities
-- ⚡ Fun fact: I turn ideas into fully working web apps!
+-  Focused on building impactful and user-friendly products
+-  Developed a full-stack Online Grocery E-Commerce Platform
+-  Continuously learning and improving my craft
+-  Open to collaborations, internships & freelance opportunities
+-  Fun fact: I turn ideas into fully working web apps!
 
 ---
 
@@ -55,5 +55,5 @@ to robust backends and databases.
 ---
 
 ## 📫 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/jin-woo-sung-4478523a8)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/jin-woo-sung-4478523a8/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
