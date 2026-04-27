@@ -99,6 +99,6 @@ I'm a passionate Full Stack Developer with hands-on experience building real-wor
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
+- **LinkedIn:** [linkedin.com/in/your-profile](www.linkedin.com/in/hitesh-talpada-468589401)
 - **Gmail:** [hhiteshkumarnavghanbhai@gmail.com](mailto:hhiteshkumarnavghanbhai@gmail.com)
 - **Phone:** +91 9737849073
